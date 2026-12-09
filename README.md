@@ -47,3 +47,7 @@ Auto-release and GitHub Actions permissions
   - In the repository `Settings` → `Actions` → `General`, under `Workflow permissions`, set `Read and write permissions` so workflows can push tags and create releases. Also allow GitHub Actions to create and approve pull requests if your workflow needs that.
 
 - Note: The workflows use the built-in `GITHUB_TOKEN` for authentication. You do not need to create a personal access token unless you want the workflow to push to protected branches or perform actions that require elevated permissions.
+
+## Support
+
+PlayerList is free. If it's useful to you, you can buy me a coffee on [Ko-fi](https://ko-fi.com/senseiissei).
